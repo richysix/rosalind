@@ -7,7 +7,7 @@ option_list <- list(
               help="Print extra output [default %default]")
 )
 
-desc <- paste('\nScript to solve the Rosalind RNA problem', 
+desc <- paste('\nScript to solve the Rosalind REVC problem', 
               'https://rosalind.info/problems/revc/',
               sep = "\n")
 

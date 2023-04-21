@@ -20,8 +20,8 @@ Return: The ID of the string having the highest GC-content, followed by the GC-c
 
 ### Sample Output
 
-Rosalind_0808
-60.919540
+    Rosalind_0808
+    60.919540
 
 ## Solutions
 

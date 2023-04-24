@@ -6,3 +6,4 @@ Solutions to [Rosalind](https://rosalind.info/problems/list-view/) problems.
 - [RNA](RNA/)
 - [REVC](REVC/)
 - [GC](GC/)
+- [HAMM](HAMM/)

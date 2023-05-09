@@ -7,3 +7,4 @@ Solutions to [Rosalind](https://rosalind.info/problems/list-view/) problems.
 - [REVC](REVC/)
 - [GC](GC/)
 - [HAMM](HAMM/)
+- [IPRB](IPRB/)

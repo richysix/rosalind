@@ -8,3 +8,4 @@ Solutions to [Rosalind](https://rosalind.info/problems/list-view/) problems.
 - [GC](GC/)
 - [HAMM](HAMM/)
 - [IPRB](IPRB/)
+- [PROT](PROT/)
